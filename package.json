@@ -9,9 +9,7 @@
     "lint": "next lint",
     "prisma:migrate:local": "dotenv -e .env.local -- npx prisma migrate dev --schema=prisma/schema.prisma",
     "prisma:generate:local": "dotenv -e .env.local -- npx prisma generate --schema=prisma/schema.prisma",
-    "postinstall": "prisma generate",
-    // "dev": "dotenv -e .env.local -- next dev",
-    // "build": "prisma migrate deploy && next build"
+    "postinstall": "prisma generate"
   },
   "dependencies": {
     "@auth/core": "0.37.4",
